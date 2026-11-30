@@ -28,5 +28,5 @@ launch vehicles, and mission operations.
 Developed as part of a team software engineering project
 at UNSW College.
 
-This public repository contains a project overview only.
-The original coursework source code is not publicly shared.
+This repository contains the backend source code
+of our UNSW College team project.
